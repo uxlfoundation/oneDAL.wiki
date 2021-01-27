@@ -1,10 +1,16 @@
-You can leave your feedback regarding oneDAL on this page.
+You can leave your feedback regarding oneDAL on this page in the [Customer Feedback](#customer-feedback) section. We ask you to read the [guidelines](#contribution-guidelines) before submitting your feedback.
 
----
+# Customer Feedback
+
+>
+>
+>
+
+>
+>
+>
 
 # Contribution Guidelines
-
-We ask you to read the following rules regarding these contributions:
 
 1. Do not use this page for questions, issues, or suggestions. There are separate [[channels|Support]] for those types of communication.
 2. Follow our [Code of Conduct](https://github.com/oneapi-src/oneDAL/blob/master/CODE_OF_CONDUCT.md) as you would for any other contribution.
@@ -29,6 +35,3 @@ The source code for that block:
 > - Make your point.
 > - Use Markdown syntax as usual.
 ```
-
-# Customer Feedback
-
