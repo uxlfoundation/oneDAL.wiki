@@ -22,7 +22,7 @@ An example:
 The source code for that block:
 
 ```
-> # Feedback Template
+> ## Feedback Template
 > 
 > Write your feedback here.
 >
