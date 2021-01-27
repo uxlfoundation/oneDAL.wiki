@@ -3,7 +3,7 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |Link|Description|
 |:---|:------------|
 |[oneDAL Home Page][onedal_homepage]|Learn about Intel® oneAPI Data Analytics Library.|
-|[Intel Analytics Software on Medium][medium_blogs]|Read blogs about optimizations and accelerations that are possible with oneDAL and daal4py.|
+|[Intel Analytics Software on Medium][medium_blogs]<br><br>[Latest blog posts](#blog-posts)|Read our blog posts about optimizations and accelerations that are possible with oneDAL and daal4py.|
 
 # Installation
 
@@ -58,6 +58,19 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |Document|Description|
 |:---|:------------|
 |[oneDAL Specifications][onedal_specifications]|Use specifications to create your implementation of oneDAL. To contribute to oneDAL Specifications, refer to its [Contribution Guidelines][oneapi_spec_contribution].|
+
+# Blog Posts
+
+Follow [Intel Analytics Software](https://medium.com/intel-analytics-software) to learn tips and tricks for more efficient data analysis with the help of daal4py.
+
+Latest blogs on Medium:
+
+- [From Hours to Minutes: 600x Faster SVM](https://medium.com/intel-analytics-software/from-hours-to-minutes-600x-faster-svm-647f904c31ae)
+- [Improve Performance of XGBoost and LightGBM Inference](https://medium.com/intel-analytics-software/improving-the-performance-of-xgboost-and-lightgbm-inference-3b542c03447e)
+- [Accelerate Kaggle Challenges Using Intel AI Analytics Toolkit](https://medium.com/intel-analytics-software/accelerate-kaggle-challenges-using-intel-ai-analytics-toolkit-beb148f66d5a)
+- [Accelerate Your scikit-learn Applications](https://medium.com/intel-analytics-software/improving-the-performance-of-xgboost-and-lightgbm-inference-3b542c03447e)
+- [Accelerate Linear Models for Machine Learning](https://medium.com/intel-analytics-software/accelerating-linear-models-for-machine-learning-5a75ff50a0fe)
+- [Accelerate K-Means Clustering](https://medium.com/intel-analytics-software/accelerate-k-means-clustering-6385088788a1)
 
 
 [onedal_homepage]: https://software.intel.com/content/www/us/en/develop/tools/oneapi/components/onedal.html
