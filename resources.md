@@ -1,5 +1,3 @@
-# Resources
-
 If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to the following resources to learn what you can do with the library:
 
 |Link|Description|
@@ -7,7 +5,7 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |[oneDAL Home Page][onedal_homepage]|Learn about Intel® oneAPI Data Analytics Library.|
 |[Intel Analytics Software on Medium][medium_blogs]|Read blogs about optimizations and accelerations that are possible with oneDAL and daal4py.|
 
-## Installation
+# Installation
 
 |Document|Description|
 |:---|:------------|
@@ -17,7 +15,7 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |[Install daal4py][daal4py_installation]|Find out about channels you can use to install daal4py.|
 |[Install daal4py from sources][daal4py_installation_from_sources]|Use to find detailed instructions on how to install and build daal4py.|
 
-## Release Information
+# Release Information
 
 |Document|Description|
 |:---|:------------|
@@ -25,7 +23,7 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |[Known Issues][known_issues]|Refer to the list of known issues to find workarounds.|
 
 
-## Get Started
+# Get Started
 
 |Document|Description|
 |:---|:------------|
@@ -33,14 +31,14 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |[Sample: Get Started with daal4py][daal4py_sample_get_started]|Run this sample code for batch linear regression to learn how to use daal4py.|
 
 
-## Reference Materials
+# Reference Materials
 
 |Document|Description|
 |:---|:------------|
 |[oneDAL Developer Guide and Reference][onedal_guide]|Find detailed information about algorithms implemented in oneDAL and their programming interfaces.|
 |[daal4py Documentation][daal4py_guide]|Find detailed information about algorithms implemented in daal4py and their programming interfaces.|
 
-## Samples and End-to-End Examples
+# Samples and End-to-End Examples
 
 |Sample|Programming Language|Description|
 |:---|:---|:------------|
@@ -55,7 +53,7 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |[Samples: Java Spark][onedal_sample_java_spark]|Java|Learn how to use oneDAL on a Spark cluster in a Java application.|
 |[Samples: Scala Spark][onedal_sample_scala_spark]|Scala|Learn how to use oneDAL on a Spark cluster in a Scala application.|
 
-## Specifications
+# Specifications
 
 |Document|Description|
 |:---|:------------|
