@@ -1,9 +1,9 @@
 If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to the following resources to learn what you can do with the library:
 
-|Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
+|Link|Description|
 |:---|:------------|
-|[oneDAL Home Page][onedal_homepage]|Learn about Intel® oneAPI Data Analytics Library.|
-|[Intel Analytics Software on Medium][medium_blogs]<br><br>[Latest blog posts](#blog-posts)|Read our blog posts about optimizations and accelerations that are possible with oneDAL and daal4py.|
+|[oneDAL Home&nbsp;Page][onedal_homepage]|Learn about Intel® oneAPI Data Analytics Library.|
+|[Intel Analytics&nbsp;Software on Medium][medium_blogs]<br><br>[Latest blog posts](#blog-posts)|Read our blog posts about optimizations and accelerations that are possible with oneDAL and daal4py.|
 |[Intel® oneAPI Programming Guide][oneapi_programming_guide]|Learn about oneAPI programming model that oneDAL is a part of.|
 |[Intel® oneAPI Base Toolkit][oneapi_base_toolkit]|Learn about the tookit that provides a core set of tools and libraries, oneDAL among them, for developing high-performance, data-centric applications across diverse architectures.|
 
