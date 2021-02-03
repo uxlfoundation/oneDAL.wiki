@@ -3,7 +3,7 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 |Link|Description|
 |:---|:------------|
 |[oneDAL&nbsp;Home&nbsp;Page][onedal_homepage]|Learn about Intel® oneAPI Data Analytics Library.|
-|[Intel&nbsp;Analytics&nbsp;Software on Medium][medium_blogs]<br><br>[Latest blog posts](#blog-posts)|Read our blog posts about optimizations and accelerations that are possible with oneDAL and daal4py.|
+|[Intel&nbsp;Analytics&nbsp;Software&nbsp;on&nbsp;Medium][medium_blogs]<br><br>[Latest blog posts](#blog-posts)|Read our blog posts about optimizations and accelerations that are possible with oneDAL and daal4py.|
 |[Intel®&nbsp;oneAPI&nbsp;Programming&nbsp;Guide][oneapi_programming_guide]|Learn about oneAPI programming model that oneDAL is a part of.|
 |[Intel®&nbsp;oneAPI&nbsp;Base&nbsp;Toolkit][oneapi_base_toolkit]|Learn about the tookit that provides a core set of tools and libraries, oneDAL among them, for developing high-performance, data-centric applications across diverse architectures.|
 
@@ -37,7 +37,7 @@ If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to
 
 |Document|Description|
 |:---|:------------|
-|[oneDAL Developer Guide and Reference][onedal_guide]|Find detailed information about algorithms implemented in oneDAL and their programming interfaces.|
+|[oneDAL&nbsp;Developer&nbsp;Guide&nbsp;and&nbsp;Reference][onedal_guide]|Find detailed information about algorithms implemented in oneDAL and their programming interfaces.|
 |[daal4py Documentation][daal4py_guide]|Find detailed information about algorithms implemented in daal4py and their programming interfaces.|
 
 # Samples and End-to-End Examples
