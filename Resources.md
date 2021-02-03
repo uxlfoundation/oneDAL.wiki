@@ -1,6 +1,6 @@
 If you are not yet using Intel® oneAPI Data Analytics Library(oneDAL), refer to the following resources to learn what you can do with the library:
 
-|Link|Description|
+|Link&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Description|
 |:---|:------------|
 |[oneDAL Home Page][onedal_homepage]|Learn about Intel® oneAPI Data Analytics Library.|
 |[Intel Analytics Software on Medium][medium_blogs]<br><br>[Latest blog posts](#blog-posts)|Read our blog posts about optimizations and accelerations that are possible with oneDAL and daal4py.|
